@@ -21,6 +21,7 @@ I build enterprise integration platforms end to end, from the screens customers 
 | Project | What it is | Stack |
 |---|---|---|
 | [**Portfolio: Pixel Garden**](https://github.com/chahhatp/chahhat_portfolio) · [live](https://chahhatp.github.io/chahhat_portfolio/) | My portfolio site, with interactive pixel-art projects | TypeScript, React, Vite |
+| [**City Light**](https://github.com/chahhatp/city-light) · [play](https://chahhatp.github.io/city-light/) | 3D top-down survival horror game: guide a light through a dark medieval city, fight monster AI and restore power | TypeScript, React, Three.js, React Three Fiber |
 | [**MERN Employee Management**](https://github.com/chahhatp/mern-employee-management) | Full-stack CRUD app with a REST API | MongoDB, Express, React, Node |
 | [**React Product Inventory**](https://github.com/chahhatp/react-product-inventory) · [live](https://chahhatp.github.io/react-product-inventory/) | Searchable inventory built with hooks | React, Bootstrap |
 | [**Vecta Corp Website**](https://github.com/chahhatp/vecta-corp-responsive-website) · [live](https://chahhatp.github.io/vecta-corp-responsive-website/) | Responsive multi-page business site | HTML, CSS, jQuery |
